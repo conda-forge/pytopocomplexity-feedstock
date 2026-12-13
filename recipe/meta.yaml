@@ -1,5 +1,5 @@
 {% set name = "pytopocomplexity" %}
-{% set version = "1.1.3" %}
+{% set version = "1.1.4" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytopocomplexity-{{ version }}.tar.gz
-  sha256: d9047dd456c05c9d3285a61f38b74bd0002741f33fa087e1e9c635dd4182ce76
+  sha256: 7326c4b42eca159ac852e9fc6587f76165579dcbde2a8df40c1fa1393783abf5
 
 build:
   noarch: python
@@ -32,7 +32,6 @@ requirements:
     - tqdm >=4.0
     - numba >=0.50
     - statsmodels >=0.12
-    - gdal >=3.0
     - ipython >=7.0
     - imageio >=2.9
 
